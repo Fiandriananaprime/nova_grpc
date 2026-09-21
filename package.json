@@ -1,0 +1,30 @@
+
+  {
+  "name": "@Fiandriananaprime/nova_grpc",
+  "private": true,
+  "type": "module",
+  "files": [
+    "proto"
+  ],
+  "version": "0.0.0",
+  "description": "shared Package for grpc protobuff",
+  "main": "index.js",
+
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fiandriananaprime/nova_grpc.git"
+  },
+  "author": "Fiandriananaprime",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/Fiandriananaprime/nova_grpc/issues"
+  },
+  "homepage": "https://github.com/Fiandriananaprime/nova_grpc#readme",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.5",
+    "@grpc/proto-loader": "^0.8.1"
+  }
+}

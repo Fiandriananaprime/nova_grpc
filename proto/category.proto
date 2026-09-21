@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package category;
+
+service CategoryService {
+    rpc GetRelatedCategoryIds(GetCategoryRequest)
+        returns (CategoryIdsResponse);
+}
+
+message GetCategoryRequest {
+    string categoryId = 1;
+}
+
+message CategoryIdsResponse {
+    repeated string categoryIds = 1;
+}
