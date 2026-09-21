@@ -5,7 +5,7 @@
   "files": [
     "proto"
   ],
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "shared Package for grpc protobuff",
   "main": "index.js",
   "scripts": {
