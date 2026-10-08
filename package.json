@@ -1,12 +1,12 @@
 {
   "name": "@Fiandriananaprime/nova_grpc",
-  "private": true,
+  "private": false,
+  "version": "0.1.0",
   "type": "module",
   "files": [
     "proto"
   ],
-  "version": "0.1.0",
-  "description": "shared Package for grpc protobuff",
+  "description": "Shared package for gRPC protobuf definitions",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -24,5 +24,8 @@
   "dependencies": {
     "@grpc/grpc-js": "^1.14.5",
     "@grpc/proto-loader": "^0.8.1"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }
