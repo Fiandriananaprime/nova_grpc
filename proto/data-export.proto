@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package dataexport;
+
+service DataExportService {
+  rpc GetDatasetPage(GetDatasetPageRequest) returns (GetDatasetPageResponse);
+}
+
+message GetDatasetPageRequest {
+  string role = 1;
+  string user_id = 2;
+  string dataset_key = 3;
+  uint32 page_size = 4;
+  string cursor = 5;
+}
+
+message GetDatasetPageResponse {
+  repeated string records = 1;
+  string next_cursor = 2;
+}
