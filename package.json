@@ -1,15 +1,24 @@
 {
   "name": "@Fiandriananaprime/nova_grpc",
   "private": false,
-  "version": "0.5.0",
+  "version": "0.6.0",
   "type": "module",
-  "files": [
-    "proto"
-  ],
-  "description": "Shared package for gRPC protobuf definitions",
   "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./proto/*.proto": "./proto/*.proto",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "proto",
+    "index.js",
+    "README.md",
+    "proto-baseline.json"
+  ],
+  "description": "Shared gRPC protobuf definitions for NovaMarket services",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node scripts/validate-protos.mjs",
+    "proto:baseline": "node scripts/validate-protos.mjs --update"
   },
   "repository": {
     "type": "git",
