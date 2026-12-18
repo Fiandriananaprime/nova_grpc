@@ -2,6 +2,9 @@ syntax = "proto3";
 
 package userdetails;
 
+option java_multiple_files = true;
+option java_package = "com.novamarket.grpc.userdetails";
+
 service BuyerDetailsService {
   rpc GetBuyerDetails(GetUserDetailsRequest) returns (BuyerDetails);
 }
