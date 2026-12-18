@@ -1,0 +1,574 @@
+{
+  "category-spec.proto": {
+    "file": "category-spec.proto",
+    "package": "categoryspec",
+    "services": {
+      "CategorySpecService": {
+        "methods": {
+          "GetCategorySpecs": {
+            "request": "GetCategorySpecsRequest",
+            "response": "GetCategorySpecsResponse"
+          }
+        }
+      }
+    },
+    "messages": {
+      "GetCategorySpecsRequest": {
+        "fields": {
+          "category_id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "GetCategorySpecsResponse": {
+        "fields": {
+          "category_id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "specs": {
+            "number": 2,
+            "type": "CategorySpec",
+            "repeated": true,
+            "optional": false
+          }
+        }
+      },
+      "CategorySpec": {
+        "fields": {
+          "id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "category_id": {
+            "number": 2,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "key": {
+            "number": 3,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "name": {
+            "number": 4,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "type": {
+            "number": 5,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "required": {
+            "number": 6,
+            "type": "bool",
+            "repeated": false,
+            "optional": false
+          },
+          "filterable": {
+            "number": 7,
+            "type": "bool",
+            "repeated": false,
+            "optional": false
+          },
+          "searchable": {
+            "number": 8,
+            "type": "bool",
+            "repeated": false,
+            "optional": false
+          },
+          "options_json": {
+            "number": 9,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      }
+    }
+  },
+  "category.proto": {
+    "file": "category.proto",
+    "package": "category",
+    "services": {
+      "CategoryService": {
+        "methods": {
+          "GetRelatedCategoryIds": {
+            "request": "GetCategoryRequest",
+            "response": "CategoryIdsResponse"
+          }
+        }
+      }
+    },
+    "messages": {
+      "GetCategoryRequest": {
+        "fields": {
+          "categoryId": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "CategoryIdsResponse": {
+        "fields": {
+          "categoryIds": {
+            "number": 1,
+            "type": "string",
+            "repeated": true,
+            "optional": false
+          }
+        }
+      }
+    }
+  },
+  "data-export.proto": {
+    "file": "data-export.proto",
+    "package": "dataexport",
+    "services": {
+      "DataExportService": {
+        "methods": {
+          "GetDatasetPage": {
+            "request": "GetDatasetPageRequest",
+            "response": "GetDatasetPageResponse"
+          }
+        }
+      }
+    },
+    "messages": {
+      "GetDatasetPageRequest": {
+        "fields": {
+          "role": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "user_id": {
+            "number": 2,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "dataset_key": {
+            "number": 3,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "page_size": {
+            "number": 4,
+            "type": "uint32",
+            "repeated": false,
+            "optional": false
+          },
+          "cursor": {
+            "number": 5,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "GetDatasetPageResponse": {
+        "fields": {
+          "records": {
+            "number": 1,
+            "type": "string",
+            "repeated": true,
+            "optional": false
+          },
+          "next_cursor": {
+            "number": 2,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      }
+    }
+  },
+  "product.proto": {
+    "file": "product.proto",
+    "package": "product",
+    "services": {
+      "ProductService": {
+        "methods": {
+          "GetProduct": {
+            "request": "GetProductRequest",
+            "response": "Product"
+          },
+          "GetProducts": {
+            "request": "GetProductsRequest",
+            "response": "GetProductsResponse"
+          }
+        }
+      }
+    },
+    "messages": {
+      "GetProductRequest": {
+        "fields": {
+          "product_id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "GetProductsRequest": {
+        "fields": {
+          "product_ids": {
+            "number": 1,
+            "type": "string",
+            "repeated": true,
+            "optional": false
+          }
+        }
+      },
+      "GetProductsResponse": {
+        "fields": {
+          "products": {
+            "number": 1,
+            "type": "Product",
+            "repeated": true,
+            "optional": false
+          }
+        }
+      },
+      "Product": {
+        "fields": {
+          "product_id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "name": {
+            "number": 2,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "image": {
+            "number": 3,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "price": {
+            "number": 4,
+            "type": "double",
+            "repeated": false,
+            "optional": false
+          },
+          "seller_id": {
+            "number": 5,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "seller_name": {
+            "number": 6,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "stock": {
+            "number": 7,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "original_price": {
+            "number": 8,
+            "type": "double",
+            "repeated": false,
+            "optional": true
+          },
+          "discount": {
+            "number": 9,
+            "type": "double",
+            "repeated": false,
+            "optional": true
+          },
+          "rating": {
+            "number": 10,
+            "type": "double",
+            "repeated": false,
+            "optional": false
+          },
+          "review_count": {
+            "number": 11,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "store_id": {
+            "number": 12,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "store_name": {
+            "number": 13,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      }
+    }
+  },
+  "seller.proto": {
+    "file": "seller.proto",
+    "package": "seller",
+    "services": {
+      "SellerBusinessService": {
+        "methods": {
+          "GetSellerBusinessDetails": {
+            "request": "GetSellerBusinessDetailsRequest",
+            "response": "SellerBusinessDetails"
+          }
+        }
+      }
+    },
+    "messages": {
+      "GetSellerBusinessDetailsRequest": {
+        "fields": {
+          "seller_id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "SellerBusinessDetails": {
+        "fields": {
+          "business_type": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "tax_id": {
+            "number": 2,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "registration_number": {
+            "number": 3,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      }
+    }
+  },
+  "user-details.proto": {
+    "file": "user-details.proto",
+    "package": "userdetails",
+    "services": {
+      "BuyerDetailsService": {
+        "methods": {
+          "GetBuyerDetails": {
+            "request": "GetUserDetailsRequest",
+            "response": "BuyerDetails"
+          }
+        }
+      },
+      "SellerDetailsService": {
+        "methods": {
+          "GetSellerDetails": {
+            "request": "GetUserDetailsRequest",
+            "response": "SellerDetails"
+          },
+          "VerifyStoreOwnership": {
+            "request": "VerifyStoreOwnershipRequest",
+            "response": "VerifyStoreOwnershipResponse"
+          }
+        }
+      },
+      "DeliveryDetailsService": {
+        "methods": {
+          "GetDeliveryDetails": {
+            "request": "GetUserDetailsRequest",
+            "response": "DeliveryDetails"
+          }
+        }
+      }
+    },
+    "messages": {
+      "GetUserDetailsRequest": {
+        "fields": {
+          "user_id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "BuyerDetails": {
+        "fields": {
+          "order_count": {
+            "number": 1,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "total_spent": {
+            "number": 2,
+            "type": "double",
+            "repeated": false,
+            "optional": false
+          },
+          "prefered_categories": {
+            "number": 3,
+            "type": "string",
+            "repeated": true,
+            "optional": false
+          }
+        }
+      },
+      "SellerDetails": {
+        "fields": {
+          "stores": {
+            "number": 1,
+            "type": "SellerStoreDetail",
+            "repeated": true,
+            "optional": false
+          }
+        }
+      },
+      "SellerStoreDetail": {
+        "fields": {
+          "store_name": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "store_description": {
+            "number": 2,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "product_count": {
+            "number": 3,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "total_sales": {
+            "number": 4,
+            "type": "double",
+            "repeated": false,
+            "optional": false
+          },
+          "rating": {
+            "number": 5,
+            "type": "double",
+            "repeated": false,
+            "optional": false
+          },
+          "total_reviews": {
+            "number": 6,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "created_at": {
+            "number": 7,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "VerifyStoreOwnershipRequest": {
+        "fields": {
+          "user_id": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "store_id": {
+            "number": 2,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "VerifyStoreOwnershipResponse": {
+        "fields": {
+          "owned": {
+            "number": 1,
+            "type": "bool",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      },
+      "DeliveryDetails": {
+        "fields": {
+          "delivery_zone": {
+            "number": 1,
+            "type": "string",
+            "repeated": false,
+            "optional": false
+          },
+          "total_deliveries": {
+            "number": 2,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "successful_deliveries": {
+            "number": 3,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "failed_deliveries": {
+            "number": 4,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          },
+          "rating": {
+            "number": 5,
+            "type": "double",
+            "repeated": false,
+            "optional": false
+          },
+          "total_reviews": {
+            "number": 6,
+            "type": "int32",
+            "repeated": false,
+            "optional": false
+          }
+        }
+      }
+    }
+  }
+}
